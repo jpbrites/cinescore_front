@@ -30,7 +30,7 @@ export default function Favorites() {
     setModalMessage(message);
     setModalType(type);
     setShowModal(true);
-    setTimeout(() => setShowModal(false), 2000); // fecha automaticamente
+    setTimeout(() => setShowModal(false), 2000); 
   };
 
   useEffect(() => {
@@ -44,7 +44,6 @@ export default function Favorites() {
     async function fetchFavorites() {
       try {
         const data = await getFavorites(user);
-        console.log("retornado: ", data);
         setFavorites(data.favorites || []);
       } catch (error) {
         console.error("Erro ao carregar favoritos:", error);

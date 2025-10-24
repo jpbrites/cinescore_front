@@ -86,7 +86,6 @@ export const addFavorite = async (userId, movieData) => {
 
 export const removeFavorite = async (userId, movieId) => {
   try {
-    console.log('user id: ', userId, "movie id: ", movieId)
     const res = await fetch(`${API_URL}/favorites/${userId}/${movieId}`, {
       method: "DELETE",
     });
